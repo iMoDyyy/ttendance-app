@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>تسجيل الحضور</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4KPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzIzMjYyQiIvPgo8cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSI5MiIgaGVpZ2h0PSI5MiIgcng9IjEwIiBmaWxsPSIjRjZGM0VDIi8+CjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjkyIiBoZWlnaHQ9IjI0IiByeD0iMTAiIGZpbGw9IiMxRjU2NzMiLz4KPGNpcmNsZSBjeD0iMzQiIGN5PSIzMCIgcj0iNCIgZmlsbD0iI0UwOEUxRCIvPgo8Y2lyY2xlIGN4PSI0NiIgY3k9IjMwIiByPSI0IiBmaWxsPSIjRTA4RTFEIi8+CjxsaW5lIHgxPSIzMCIgeTE9IjU4IiB4Mj0iOTgiIHkyPSI1OCIgc3Ryb2tlPSIjRDhEMkMyIiBzdHJva2Utd2lkdGg9IjMiLz4KPGxpbmUgeDE9IjMwIiB5MT0iNzQiIHgyPSI5OCIgeTI9Ijc0IiBzdHJva2U9IiNEOEQyQzIiIHN0cm9rZS13aWR0aD0iMyIvPgo8bGluZSB4MT0iMzAiIHkxPSI5MCIgeDI9IjcwIiB5Mj0iOTAiIHN0cm9rZT0iI0Q4RDJDMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNTgiIHI9IjUiIGZpbGw9IiM0QzdBNTIiLz4KPGNpcmNsZSBjeD0iMzAiIGN5PSI3NCIgcj0iNSIgZmlsbD0iI0IwNDMyQiIvPgo8Y2lyY2xlIGN4PSIzMCIgY3k9IjkwIiByPSI1IiBmaWxsPSIjRTA4RTFEIi8+Cjwvc3ZnPg==">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4KPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyNCIgZmlsbD0iIzIzMjYyQiIvPgo8cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSI5MiIgaGVpZ2h0PSI5MiIgcng9IjEwIiBmaWxsPSIjRjZGM0VDIi8+CjxyZWN0IHg9IjE4IiB5PSIxOCIgd2lkdGg9IjkyIiBoZWlnaHQ9IjI0IiByeD0iMTAiIGZpbGw9IiMxRjU2NzMiLz4KPGNpcmNsZSBjeD0iMzQiIGN5PSIzMCIgcj0iNCIgZmlsbD0iI0UwOEUxRCIvPgo8Y2lyY2xlIGN4PSI0NiIgY3k9IjMwIiByPSI0IiBmaWxsPSIjRTA4RTFEIi8+CjxsaW5lIHgxPSIzMCIgeTE9IjU4IiB4Mj0iOTgiIHkyPSI1OCIgc3Ryb2tlPSIjRDhEMkMyIiBzdHJva2Utd2lkdGg9IjMiLz4KPGxpbmUgeDE9IjMwIiB5MT0iNzQiIHgyPSI5OCIgeTI9Ijc0IiBzdHJva2U9IiNEOEQyQzIiIHN0cm9rZS13aWR0aD0iMyIvPgo8bGluZSB4MT0iMzAiIHkxPSI5MCIgeDI9IjcwIiB5Mj0iOTAiIHN0cm9rZT0iI0Q4RDJDMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjMwIiBjeT0iNTgiIHI9IjUiIGZpbGw9IiM0QzdBNTIiLz4KPGNpcmNsZSBjeD0iMzAiIGN5PSI3NCIgcj0iNSIgZmlsbD0iI0IwNDMyQiIvPgo8Y2lyY2xlIGN4PSIzMCIgY3k9IjkwIiByPSI1IiBmaWxsPSIjRTA4RTFEIi8+Cjwvc3ZnPg==">
+<meta name="theme-color" content="#23262B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="سجل الحضور">
+<meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#23262B; --paper:#F6F3EC; --blue:#1F5673; --amber:#E08E1D; --rust:#B0432B; --line:#D8D2C2; }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);font-family:'Tajawal',sans-serif;color:var(--ink);-webkit-tap-highlight-color:transparent;}
+  h1,h2,h3,.disp{font-family:'Cairo',sans-serif;}
+  .mono{font-family:'Roboto Mono',monospace;}
+  .app{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);}
+  header.top{background:var(--ink);color:var(--paper);padding:16px 18px 14px;position:sticky;top:0;z-index:20;border-bottom:3px solid var(--amber);}
+  header.top .title{font-size:19px;font-weight:800;letter-spacing:.3px;}
+  header.top .sub{font-size:12px;opacity:.75;margin-top:2px;}
+  .role-badge{font-size:11px;padding:4px 10px;border-radius:20px;background:rgba(224,142,29,.18);color:var(--amber);border:1px solid rgba(224,142,29,.4);font-weight:700;float:left;}
+  main{flex:1;padding:16px 14px 30px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.03);}
+  .section-title{font-size:13px;color:var(--blue);font-weight:700;margin:0 0 10px;display:flex;align-items:center;gap:8px;}
+  .section-title::before{content:'';width:4px;height:14px;background:var(--amber);border-radius:2px;display:inline-block;}
+  label{font-size:12px;color:#555;display:block;margin-bottom:4px;font-weight:500;}
+  input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:14px;font-family:'Tajawal',sans-serif;background:#fdfcfa;color:var(--ink);}
+  input.mono{font-family:'Roboto Mono',monospace;}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber);}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .btn{border:none;border-radius:8px;padding:10px 14px;font-weight:700;font-size:14px;cursor:pointer;font-family:'Tajawal',sans-serif;}
+  .btn:active{opacity:.75;}
+  .btn-blue{background:var(--blue);color:#fff;}
+  .btn-ghost{background:transparent;color:var(--blue);border:1px solid var(--blue);}
+  .btn-wa{background:#25D366;color:#fff;}
+  .btn-block{width:100%;}
+  .icon-btn{background:none;border:none;color:var(--rust);font-size:18px;cursor:pointer;padding:4px;}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 18px;border-radius:20px;font-size:13px;z-index:60;opacity:0;transition:opacity .25s;pointer-events:none;}
+  .toast.show{opacity:1;}
+  .hint{font-size:11px;color:#888;text-align:center;margin-top:10px;line-height:1.6;}
+</style>
+</head>
+<body>
+<div id="root" class="app"></div>
+<div id="toast" class="toast"></div>
+
+<script>
+function todayStr(){ const d=new Date(); return d.toISOString().slice(0,10); }
+function utf8_b64(str){ return btoa(unescape(encodeURIComponent(str))); }
+function b64_utf8(str){ return decodeURIComponent(escape(atob(str))); }
+
+let roster = [];        // [{id, name}] imported from admin device, session-only
+let dayEntries = {};     // employeeId -> {checkIn, checkOut, absent}
+let extraRows = [];      // ad-hoc people not in roster: {name, checkIn, checkOut, absent}
+let entryDate = todayStr();
+let lockedDate = null;   // date string of the last sheet that was already sent
+
+function ensureDayEntry(empId){
+  if(!dayEntries[empId]) dayEntries[empId] = { checkIn:'', checkOut:'', absent:false };
+  return dayEntries[empId];
+}
+function resetDay(){
+  dayEntries = {};
+  extraRows = [];
+  roster.forEach(e=>ensureDayEntry(e.id));
+}
+
+function toast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),1800);
+}
+
+function render(){
+  // if a new calendar day has arrived since the last lock, unlock and start fresh
+  entryDate = todayStr();
+  if(lockedDate && lockedDate !== entryDate){
+    lockedDate = null;
+    resetDay();
+  }
+  roster.forEach(e=>ensureDayEntry(e.id));
+  const locked = lockedDate === entryDate;
+  const root = document.getElementById('root');
+  root.innerHTML = `
+  <header class="top">
+    <span class="role-badge">جهاز التسجيل</span>
+    <div class="title disp">تسجيل الحضور</div>
+    <div class="sub">${new Date().toLocaleDateString('ar-EG',{weekday:'long',year:'numeric',month:'long',day:'numeric'})}</div>
+  </header>
+  <main>
+    ${rosterBoxTemplate()}
+    <div class="card">
+      <div class="section-title">كشف حضور اليوم</div>
+      <div class="mono" style="font-size:15px;font-weight:700;">${entryDate}</div>
+      ${locked ? `<div class="hint" style="margin-top:8px;color:var(--rust);">🔒 تم إرسال كشف هذا اليوم بالفعل — للعرض فقط، لا يمكن التعديل. سيتوفر كشف جديد تلقائياً غداً.</div>` : ''}
+    </div>
+    ${roster.length ? roster.map(e=>empTemplate(e, locked)).join('') : `<div class="card"><div class="hint" style="margin:0;">استورد قائمة الموظفين أعلاه أولاً، أو أضف أشخاصاً يدوياً بالأسفل.</div></div>`}
+    ${extraRows.map((r,i)=>extraTemplate(r, i, locked)).join('')}
+    ${locked ? '' : `<button class="btn btn-ghost btn-block" id="add-extra" style="margin-bottom:10px;">➕ إضافة شخص غير موجود بالقائمة</button>`}
+    ${locked ? '' : `<button class="btn btn-wa btn-block" id="send-sheet">📤 إرسال الكشف عبر واتساب</button>
+    <p class="hint">سيُفتح واتساب برسالة جاهزة فيها الكشف + كود استيراد. أرسلها لصاحب جهاز الإدارة ليضغط "استيراد" عنده. بعد الإرسال يُقفل كشف اليوم تلقائياً.</p>`}
+  </main>`;
+  attachEvents(locked);
+}
+
+function empTemplate(emp, locked){
+  const r = ensureDayEntry(emp.id);
+  const dis = locked ? 'disabled' : '';
+  return `
+  <div class="card" data-emp="${emp.id}">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+      <span class="name" style="font-weight:700;font-size:14px;">${emp.name}</span>
+      <label style="display:flex;align-items:center;gap:5px;font-size:12px;margin:0;">
+        <input type="checkbox" class="absent-chk" ${r.absent?'checked':''} ${dis} style="width:auto;">غياب
+      </label>
+    </div>
+    <div class="grid2 att-inputs" style="${r.absent?'display:none;':''}">
+      <div><label>حضور</label><input type="time" class="mono in-time" value="${r.checkIn}" ${dis}></div>
+      <div><label>انصراف</label><input type="time" class="mono out-time" value="${r.checkOut}" ${dis}></div>
+    </div>
+  </div>`;
+}
+
+function extraTemplate(r, i, locked){
+  const dis = locked ? 'disabled' : '';
+  return `
+  <div class="card" data-extra="${i}">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;">
+      <input type="text" class="extra-name" placeholder="اسم الموظف" value="${r.name}" style="flex:1;" ${dis}>
+      ${locked ? '' : '<button class="icon-btn del-extra" title="حذف">✕</button>'}
+    </div>
+    <label style="display:flex;align-items:center;gap:5px;font-size:12px;margin-bottom:8px;">
+      <input type="checkbox" class="extra-absent" ${r.absent?'checked':''} ${dis} style="width:auto;">غياب
+    </label>
+    <div class="grid2 extra-inputs" style="${r.absent?'display:none;':''}">
+      <div><label>حضور</label><input type="time" class="mono extra-in" value="${r.checkIn}" ${dis}></div>
+      <div><label>انصراف</label><input type="time" class="mono extra-out" value="${r.checkOut}" ${dis}></div>
+    </div>
+  </div>`;
+}
+
+function rosterBoxTemplate(){
+  const count = roster.length;
+  return `
+  <div class="card">
+    <div class="section-title">📥 قائمة الموظفين ${count?`(${count} موظف محفوظ)`:'(فارغة)'}</div>
+    <label>الصق رسالة قائمة الموظفين الواردة من جهاز الإدارة</label>
+    <textarea id="roster-text" rows="2" class="mono" style="font-size:12px;"></textarea>
+    <button class="btn btn-blue btn-block" id="import-roster" style="margin-top:8px;">استيراد القائمة</button>
+  </div>`;
+}
+
+function attachEvents(locked){
+  const importBtn = document.getElementById('import-roster');
+  if(importBtn) importBtn.onclick = ()=>{
+    const raw = document.getElementById('roster-text').value;
+    const matches = raw.match(/[A-Za-z0-9+/=]{30,}/g);
+    if(!matches || !matches.length){ toast('لم يتم العثور على كود صالح'); return; }
+    try{
+      const payload = JSON.parse(b64_utf8(matches[matches.length-1]));
+      roster = payload.employees || [];
+      roster.forEach(e=>ensureDayEntry(e.id));
+      toast('تم استيراد '+roster.length+' موظف');
+      render();
+    }catch(e){ toast('تعذر قراءة الكود'); }
+  };
+
+  if(locked) return; // read-only day: no further editable handlers
+
+  document.querySelectorAll('[data-emp]').forEach(card=>{
+    const empId = card.dataset.emp;
+    const r = ensureDayEntry(empId);
+    card.querySelector('.in-time').oninput = (e)=>{ r.checkIn = e.target.value; };
+    card.querySelector('.out-time').oninput = (e)=>{ r.checkOut = e.target.value; };
+    card.querySelector('.absent-chk').onchange = (e)=>{
+      r.absent = e.target.checked;
+      card.querySelector('.att-inputs').style.display = e.target.checked ? 'none' : 'grid';
+    };
+  });
+
+  document.querySelectorAll('[data-extra]').forEach(card=>{
+    const i = Number(card.dataset.extra);
+    card.querySelector('.extra-name').oninput = (e)=>{ extraRows[i].name = e.target.value; };
+    card.querySelector('.extra-in').oninput = (e)=>{ extraRows[i].checkIn = e.target.value; };
+    card.querySelector('.extra-out').oninput = (e)=>{ extraRows[i].checkOut = e.target.value; };
+    card.querySelector('.extra-absent').onchange = (e)=>{
+      extraRows[i].absent = e.target.checked;
+      card.querySelector('.extra-inputs').style.display = e.target.checked ? 'none' : 'grid';
+    };
+    card.querySelector('.del-extra').onclick = ()=>{ extraRows.splice(i,1); render(); };
+  });
+
+  document.getElementById('add-extra').onclick = ()=>{
+    extraRows.push({ name:'', checkIn:'', checkOut:'', absent:false });
+    render();
+  };
+
+  document.getElementById('send-sheet').onclick = ()=>{
+    const records = [];
+    const readableLines = [];
+    roster.forEach(emp=>{
+      const r = dayEntries[emp.id];
+      if(!r) return;
+      if(!r.absent && !r.checkIn && !r.checkOut) return; // skip untouched rows
+      records.push({ employeeId: emp.id, checkIn:r.checkIn, checkOut:r.checkOut, absent:r.absent });
+      readableLines.push(r.absent ? `- ${emp.name}: غياب` : `- ${emp.name}: حضور ${r.checkIn||'—'} / انصراف ${r.checkOut||'—'}`);
+    });
+    extraRows.forEach(r=>{
+      if(!r.name || !r.name.trim()) return;
+      const nm = r.name.trim();
+      records.push({ name: nm, checkIn:r.checkIn, checkOut:r.checkOut, absent:r.absent });
+      readableLines.push(r.absent ? `- ${nm} (جديد): غياب` : `- ${nm} (جديد): حضور ${r.checkIn||'—'} / انصراف ${r.checkOut||'—'}`);
+    });
+    if(!records.length){ toast('سجّل حضور موظف واحد على الأقل'); return; }
+    const payload = { date: entryDate, records };
+    const code = utf8_b64(JSON.stringify(payload));
+    const message = `كشف حضور ليوم ${entryDate}:\n${readableLines.join('\n')}\n\nكود الاستيراد (لا تحذفه):\n${code}`;
+    const waLink = 'https://wa.me/?text=' + encodeURIComponent(message);
+    const a = document.createElement('a'); a.href=waLink; a.target='_blank'; a.rel='noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    lockedDate = entryDate;
+    render();
+  };
+}
+
+render();
+</script>
+</body>
+</html>
